@@ -1,6 +1,6 @@
 # 👋 Hi, I'm Anshul Katariya
 
-🎓 BCA Student  
+🎓 BCA Graduated  
 💻 Frontend Developer | React JS Learner  
 🚀 Passionate about Web Development & Problem Solving  
 
